@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>DhofarCare – AI Recommendation</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <header>
+    <h1>AI-Based Recommendation</h1>
+    <nav>
+      <a href='index.html'>Home</a>
+      <a href='booking.html'>Book</a>
+      <a href='vr.html'>VR Preview</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Select a service to get a smart suggestion</h2>
+    <select id='aiService'>
+      <option value='Cleaning'>Cleaning</option>
+      <option value='Salon'>Home Salon</option>
+      <option value='AC'>AC</option>
+    </select>
+    <button class='btn' onclick='runAI()'>Recommend Provider</button>
+    <div id='aiResult' style='margin-top:1rem; font-weight:bold;'></div>
+  </main>
+  <script src='ai.js'></script>
+</body>
+</html>

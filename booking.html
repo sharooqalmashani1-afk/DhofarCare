@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>DhofarCare – Booking</title>
+  <link rel='stylesheet' href='style.css'>
+  <script src='https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js'></script>
+  <script src='https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js'></script>
+</head>
+<body>
+  <header>
+    <h1>DhofarCare – Booking</h1>
+    <nav>
+      <a href='index.html'>Home</a>
+      <a href='ai.html'>AI Recommendation</a>
+      <a href='vr.html'>VR Preview</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Book a Home Service</h2>
+    <form id='bookingForm'>
+      <label for='name'>Full Name</label>
+      <input id='name' required>
+      <label for='service'>Service Type</label>
+      <select id='service' required>
+        <option value='Cleaning'>Cleaning</option>
+        <option value='Salon'>Home Salon</option>
+        <option value='Plumbing'>Plumbing</option>
+        <option value='AC'>AC Maintenance</option>
+      </select>
+      <label for='date'>Preferred Date</label>
+      <input id='date' type='date' required>
+      <button type='submit' class='btn'>Submit Booking</button>
+    </form>
+    <p id='msg' style='text-align:center;'></p>
+  </main>
+  <script src='app.js'></script>
+</body>
+</html>
